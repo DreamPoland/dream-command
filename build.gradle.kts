@@ -5,7 +5,7 @@ plugins {
 
 allprojects {
     group = "cc.dreamcode.command"
-    version = "2.4.1"
+    version = "2.4.2"
 
     apply(plugin = "java-library")
     apply(plugin = "maven-publish")
